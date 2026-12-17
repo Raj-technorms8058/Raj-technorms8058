@@ -1,350 +1,302 @@
-
 <div align="center">
 
-# Rajveer Singh
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302B63,100:00D4FF&height=220&section=header&text=Rajveer%20Singh&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20SYSTEMS%20%7C%20BACKEND&descAlignY=60&descSize=17"/>
 
-### Software Engineer | C++ | Python | Systems & AI/ML
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Building+Reliable+Software;Exploring+Systems+and+Networking;Engineering+with+C%2B%2B+and+Python;Turning+Ideas+Into+Working+Software"/>
 
-**Building reliable software, exploring systems, and solving challenging engineering problems.**
+<br/><br/>
 
-Jaipur, India
+<a href="https://github.com/Raj-technorms8058">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/rajveer-singh-6b0397350">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/Raj_veer_8058/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+<a href="https://codolio.com/profile/Raj_veer_8058">
+<img src="https://img.shields.io/badge/Codolio-7C3AED?style=for-the-badge"/>
+</a>
 
-<p>
-  <a href="https://linkedin.com/in/rajveer-singh-6b0397350">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/Raj_veer_8058/">
-    <img src="https://img.shields.io/badge/LeetCode-400%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://codolio.com/profile/Raj_veer_8058">
-    <img src="https://img.shields.io/badge/Codolio-Profile-7C3AED?style=for-the-badge" />
-  </a>
-  <a href="mailto:rajsinghrathor8058@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Raj-technorms8058&style=for-the-badge&color=blueviolet"/>
 
 </div>
 
 ---
 
-## About Me
-
-I'm a Computer Science and Engineering student at **Swami Keshvanand Institute of Technology (SKIT), Jaipur**, passionate about software engineering, problem-solving, and building practical applications.
-
-My interests lie at the intersection of **systems programming, backend engineering, computer networks, and machine learning**.
-
-I enjoy understanding how things work internally, designing structured solutions, and translating technical concepts into working software.
-
-- Building systems-oriented applications using **C++ and Python**.
-- Exploring **computer networks, TCP/IP, packet processing, and multithreading**.
-- Developing backend applications, REST APIs, and database-driven systems.
-- Applying machine learning to practical data-driven problems.
-- Practicing Data Structures and Algorithms consistently.
-
-**Currently focused on:** Software Engineering, Advanced DSA, Systems Programming, and Backend Development.
-
----
-
-## Technical Stack
-
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,mysql" />
-</p>
-
-**Backend & Web Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,html,css,bootstrap,mysql" />
-</p>
-
-**Machine Learning & Data Science**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-`NumPy` · `Pandas` · `Matplotlib` · `Scikit-learn` · `Regression` · `Classification` · `EDA` · `Feature Engineering` · `Cross-Validation`
-
-**Systems & Computer Science**
-
-`Data Structures & Algorithms` · `Object-Oriented Programming` · `Computer Networks` · `TCP/IP` · `Ethernet` · `IPv4` · `TCP/UDP` · `PCAP Processing` · `TLS/SNI Extraction` · `Multi-threading`
-
-**Tools & Development Environment**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
----
-
-## Featured Projects
-
-### 01. PacketHawk
-**Deep Packet Inspection & Network Traffic Analysis Engine**
-
-`C++` `Python` `PCAP` `TCP/IP` `TLS/SNI` `Multi-threading`
-
-A systems-oriented Deep Packet Inspection engine designed to parse raw network traffic, inspect protocol headers, identify application-level information, and classify network traffic.
-
-**Engineering Highlights**
-
-- Implemented packet parsing for Ethernet, IPv4, TCP, and UDP protocols.
-- Developed raw PCAP processing and protocol header inspection.
-- Implemented TLS Server Name Indication (SNI) extraction for domain identification.
-- Built JSON-based rule processing for HTTPS application classification.
-- Implemented IP-based and domain-based traffic filtering.
-- Designed a multithreaded packet-processing pipeline for concurrent analysis.
-
-**Core Focus:** Network Programming · Protocol Analysis · Systems Engineering · Concurrency
-
----
-
-### 02. Expense Tracker
-**Multi-User Financial Management Platform**
-
-`Python` `Flask` `MySQL` `SQLite` `REST APIs` `Matplotlib`
-
-A financial management platform designed to handle user authentication, expense tracking, transaction management, and financial analytics.
-
-**Engineering Highlights**
-
-- Developed secure multi-user authentication and session management.
-- Implemented role-based access control and authorization.
-- Integrated MySQL and SQLite using structured database schemas.
-- Developed RESTful APIs for expense-management operations.
-- Implemented SQL-based analytics using SUM, AVG, and GROUP BY.
-- Built transaction analysis and financial data visualizations.
-
-**Core Focus:** Backend Development · Database Management · API Design · Data Analytics
-
----
-
-### 03. Village Era Products
-**E-Commerce Platform for Rural Products**
-
-`PHP` `MySQL` `HTML5` `CSS3` `Bootstrap`
-
-An e-commerce application focused on showcasing and promoting rural and handmade products through a web-based platform.
-
-**Engineering Highlights**
-
-- Developed responsive web interfaces.
-- Integrated PHP with MySQL for data management.
-- Implemented database-driven product functionality.
-- Designed reusable layouts using Bootstrap.
-
-**Core Focus:** Web Development · Database Integration · Application Development
-
----
-
-<p align="center">
-  <a href="https://github.com/Raj-technorms8058?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## Professional Experience
-
-### AI/ML Intern | SkillOrbit Private Limited
-**June 2026 – July 2026**
-
-- Completed 10+ practical assignments involving data preprocessing and feature engineering.
-- Implemented 6+ predictive models using supervised learning techniques.
-- Worked on model training, validation, and performance evaluation.
-- Analyzed 20+ data features through exploratory data analysis and visualization.
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
-
-### AI/ML Intern | Cynbit Technologies Private Limited
-**June 2025 – July 2025**
-
-- Processed 50,000+ records through data cleaning, preprocessing, and feature engineering.
-- Developed regression and classification models using Scikit-learn.
-- Applied cross-validation and model performance evaluation techniques.
-- Created visualizations to analyze datasets and communicate insights.
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
-
-### Web Development Intern | Kistechno Software Private Limited
-**June 2024 – July 2024**
-
-- Developed responsive web applications using HTML5, CSS3, and Bootstrap.
-- Integrated applications with SQL databases for data storage and retrieval.
-- Used Git for version control and structured development workflows.
-
-`HTML5` `CSS3` `Bootstrap` `SQL` `Git`
-
----
-
-## Problem Solving & Competitive Programming
+<h2 align="center">⚡ ABOUT ME</h2>
 
 <div align="center">
 
-# 400+
+<img src="https://img.shields.io/badge/SYSTEMS_PROGRAMMING-FF6B6B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BACKEND_ENGINEERING-BB86FC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROBLEM_SOLVING-FF6B6B?style=for-the-badge"/>
 
-### Data Structures & Algorithms Problems Solved
+<br/><br/>
 
-**LeetCode · GeeksforGeeks**
+I'm a Computer Science engineer interested in building software that goes beyond the surface level.
+
+I enjoy understanding how systems work internally, solving engineering problems, and developing applications that combine performance, reliability, and practical functionality.
+
+</div>
 
 <br/>
 
-<a href="https://leetcode.com/u/Raj_veer_8058/">
-  <img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-<a href="https://codolio.com/profile/Raj_veer_8058">
-  <img src="https://img.shields.io/badge/Codolio-View%20Progress-7C3AED?style=for-the-badge" />
-</a>
+<div align="center">
+
+<table align="center">
+<tr>
+<td align="center">
+
+### 💻 ENGINEERING
+
+<img src="https://img.shields.io/badge/01-SYSTEMS_PROGRAMMING-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-COMPUTER_NETWORKS-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-BACKEND_ENGINEERING-161B22?style=for-the-badge"/>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🚀 TECHNICAL INTERESTS
+
+<img src="https://img.shields.io/badge/01-OPERATING_SYSTEMS-302B63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-DATABASE_SYSTEMS-302B63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-ALGORITHMS_AND_PROBLEM_SOLVING-302B63?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
-**Core Problem-Solving Areas**
-
-`Arrays` · `Strings` · `Linked Lists` · `Stacks` · `Queues` · `Trees` · `Graphs` · `Recursion` · `Dynamic Programming` · `Greedy Algorithms` · `Binary Search`
-
 ---
 
-## GitHub Analytics
+<h2 align="center">🛠️ TECHNOLOGY STACK</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raj-technorms8058&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### 💻 Programming Languages
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raj-technorms8058&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,php,mysql&theme=dark"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Raj-technorms8058&theme=tokyonight&hide_border=true" />
+### 🌐 Web Development & Tools
+
+<img src="https://skillicons.dev/icons?i=flask,html,css,bootstrap,git,github,vscode,linux&theme=dark"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raj-technorms8058&theme=tokyo-night&hide_border=true&area=true" />
+### 📊 Data Science & Machine Learning
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+<br/><br/>
+
+### ⚙️ Core Concepts
+
+<img src="https://img.shields.io/badge/DSA-FF6B6B?style=flat-square"/>
+<img src="https://img.shields.io/badge/OOP-845EC2?style=flat-square"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-008F7A?style=flat-square"/>
+<img src="https://img.shields.io/badge/PCAP-0081CF?style=flat-square"/>
+<img src="https://img.shields.io/badge/TLS%2FSNI-FF9671?style=flat-square"/>
+<img src="https://img.shields.io/badge/Multithreading-C34A36?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL-4B7BEC?style=flat-square"/>
 
 </div>
 
 ---
 
-## Education
-
-**Swami Keshvanand Institute of Technology, Management & Gramothan (SKIT)**
-
-B.Tech in Computer Science & Engineering
-
-Jaipur, Rajasthan | 2023 – 2027
-
-- **CGPA:** 9.63 / 10
-- **Academic Standing:** Top 5% of CSE Cohort
-
-**Aditya Birla Public School**
-
-Class XII | CBSE | 94.60% | 2022
-
-**Padma Binani Public School**
-
-Class X | CBSE | 89.50% | 2020
-
----
-
-## Achievements & Certifications
-
-**Achievements**
-
-- Solved 400+ DSA problems across LeetCode and GeeksforGeeks.
-- Maintained a CGPA of 9.63/10 at SKIT.
-- Ranked among the Top 5% of the CSE cohort.
-- Participated in Innov8 Hackathon at JECRC University.
-
-**Certifications**
-
-| Certification | Provider |
-|---|---|
-| Fundamentals of Machine Learning and Artificial Intelligence | AWS |
-| Machine Learning Fundamentals | Databricks / Simplilearn |
-| Problem Solving through Programming in C | NPTEL |
-| Python 3.4.3 Training | EduPyramids / SINE / IIT Bombay |
-
----
-
-## Currently Working On
-
-- **FCFS Process Scheduling Simulator:** Developing a modular operating-system process scheduling simulator in C.
-- **Advanced C Programming:** Practicing dynamic memory allocation, pointers, structures, file handling, and modular programming.
-- **Systems Programming:** Strengthening fundamentals of process management, scheduling, memory management, and operating systems.
-- **Problem Solving:** Consistently practicing advanced DSA problems using C++.
-
----
-
-## Engineering Interests
-
-| Domain | Areas of Interest |
-|---|---|
-| Systems Programming | C/C++, Memory Management, Multithreading |
-| Backend Engineering | REST APIs, Authentication, Database Design |
-| Computer Networks | TCP/IP, Packet Inspection, Protocol Analysis |
-| Operating Systems | Process Scheduling, Synchronization, Memory Management |
-| Machine Learning | Predictive Modeling, Feature Engineering, Model Evaluation |
-| Algorithms | DSA, Graph Algorithms, Dynamic Programming |
-
----
-
-## Development Philosophy
-
-- **Understand Before Implementing:** Focus on understanding the underlying concepts before writing code.
-- **Modularity Matters:** Build reusable components with clearly defined responsibilities.
-- **Think About Edge Cases:** Consider correctness, reliability, and unexpected inputs.
-- **Write Maintainable Code:** Prefer readable, structured, and scalable implementations.
-- **Keep Improving:** Learn from mistakes, optimize solutions, and continuously strengthen fundamentals.
-
----
-
-## Beyond Coding
-
-Apart from building software, I enjoy:
-
-- Exploring how operating systems and computer networks work internally.
-- Solving algorithmic challenges and improving problem-solving approaches.
-- Experimenting with new technologies and development tools.
-- Participating in technical events and collaborative learning.
-- Turning theoretical computer science concepts into practical implementations.
-
----
-
-
-## GitHub Achievements
+<h2 align="center">🚀 EXPLORE MY WORK</h2>
 
 <div align="center">
 
-<img src="https://gitshine.com/trophy?username=Raj-technorms8058&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" />
+<a href="https://github.com/Raj-technorms8058?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+Explore my repositories, programming experiments, systems projects and problem-solving implementations.
 
 </div>
 
+---
+
+<h2 align="center">🎯 WHAT I'M EXPLORING</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-00E5FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ENGINEERING_MINDSET-BB86FC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILDING_AND_EXPLORING-FF6B6B?style=for-the-badge"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<table align="center">
+<tr>
+<td align="center">
+
+### 💻 SYSTEMS PROGRAMMING
+
+C • C++ • Pointers • Dynamic Memory Allocation • Memory Management • Process Management
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### ⚙️ OPERATING SYSTEMS
+
+Process Scheduling • Threads • Semaphores • Mutex • Synchronization • Deadlocks
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🌐 COMPUTER NETWORKS
+
+TCP/IP • Ethernet • Packet Parsing • Deep Packet Inspection • TLS • SNI Extraction
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🚀 BACKEND ENGINEERING
+
+Python • Flask • Django • REST APIs • Authentication • Database Integration
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🗄️ DATABASE SYSTEMS
+
+SQL • MySQL • Database Design • Joins • Subqueries • Query Optimization
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🧠 DATA STRUCTURES & ALGORITHMS
+
+Arrays • Linked Lists • Trees • Graphs • Dynamic Programming • Greedy Algorithms
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<h3 align="center">⚡ MY ENGINEERING WORKFLOW</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01_UNDERSTAND-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02_DESIGN-302B63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03_IMPLEMENT-008F7A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04_OPTIMIZE-6C63FF?style=for-the-badge"/>
+
+</div>
 
 ---
 
-## Let's Connect
-
-I'm always interested in connecting with developers, exploring engineering challenges, and collaborating on meaningful software projects.
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raj-technorms8058&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=00E5FF&icon_color=BB86FC"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raj-technorms8058&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00E5FF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Raj-technorms8058&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF6B6B&currStreakLabel=BB86FC"/>
+
+</div>
+
+---
+
+<h2 align="center">🌌 CONTRIBUTION ACTIVITY</h2>
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/BB86FC/Raj-technorms8058" width="100%" alt="GitHub Contribution Graph"/>
+
+</div>
+
+---
+
+<h2 align="center">🏆 GITHUB TROPHIES</h2>
+
+<div align="center">
+
+<img src="https://gitshine.com/trophy?username=Raj-technorms8058&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+<h2 align="center">📄 MY RESUME</h2>
+
+<div align="center">
+
+<img src="./Rajveer_Singh_RESUME.png" width="95%" alt="Rajveer Singh Resume"/>
+
+<br/><br/>
+
+<a href="./Rajveer_Singh_RESUME.png">
+<img src="https://img.shields.io/badge/VIEW_FULL_RESUME-00C853?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<div align="center">
+
+Always interested in software engineering, systems development, and meaningful technical collaborations.
+
+<br/><br/>
 
 <a href="https://linkedin.com/in/rajveer-singh-6b0397350">
-  <img src="https://img.shields.io/badge/LinkedIn-Rajveer%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/Raj-technorms8058">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+
 <a href="mailto:rajsinghrathor8058@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Raj-technorms8058">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Learn deeply. Build thoughtfully. Engineer relentlessly.**
+### 💫 UNDERSTAND DEEPLY. BUILD THOUGHTFULLY. ENGINEER RELENTLESSLY.
 
 ⭐ Thanks for visiting my profile!
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:302B63,100:090979&height=160&section=footer&animation=twinkling"/>
